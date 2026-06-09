@@ -1,0 +1,8 @@
+Prompt:
+Quiero que seas experto en ciencia y desarrolles la historia de la física en 3 partes fundamentales; física clásica, física pre moderna y física moderna. Desarrolla una línea del tiempo con los avances que consideres más significativos para el ser humano y lo sintetices en 3 tablas respectivamente y un ensayo que dejo a tu consideración la longitud del mismo.
+
+¿Por qué elegí este prompt?
+Me parece que asigna un rol bastante interesante para una historia tan nutrida en muchos aspectos y que es una tarea compleja para averiguar que tan bueno es el modelo de IA. 
+
+¿Qué espero como respuesta?
+Espero unas tablas sintetizadas que tendrán mucha relación con el ensayo y así tener un mejor análisis de cada etapa de la física.
